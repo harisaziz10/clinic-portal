@@ -1,0 +1,11 @@
+{
+  "name": "clinic-portal-web",
+  "version": "0.4.0",
+  "private": true,
+  "dependencies": {
+    "marked": "0.3.6",
+    "moment": "2.19.3",
+    "ws": "7.4.0",
+    "node-fetch": "2.6.0"
+  }
+}
